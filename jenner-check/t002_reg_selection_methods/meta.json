@@ -1,0 +1,1 @@
+{"bundle":"t002_reg_selection_methods","source_file":"ex8_1_3.sas","source_blob_sha":"67c90273d28b96b876e4ad5c6cc12a122949530b","source_commit":"8bda3ea2c4b54c71869644cbfcab69a7d36dc020","notes":"PROC REG with five SELECTION= methods on the 6-row inline data; script unmodified."}
