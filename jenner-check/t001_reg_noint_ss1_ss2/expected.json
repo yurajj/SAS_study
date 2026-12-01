@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-01",
+  "_captured_run_id": "r_20d28e9fb16b47c6b42d3c107dba16b9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC REG data=WORK.EX8_1",
+    "NOTE: PROC REG: processed 1 job(s) in batch"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

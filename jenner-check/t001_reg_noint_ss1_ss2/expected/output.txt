@@ -1,0 +1,79 @@
+                                                   The Jenner System               11:05 Tuesday, December 1, 2026     1
+
+                                           Obs    x0    x1    x2    x3     y
+
+                                            1      1     1    -1    -1     7
+                                            2      1     2    -1     0     8
+                                            3      1     3    -1     1    10
+                                            4      1     1     1     1    15
+                                            5      1     2     1     0    18
+                                            6      1     3     1    -1    26
+
+                                                   The Jenner System               11:05 Tuesday, December 1, 2026     2
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                 Dependent Variable: y                                                  
+
+                                         Number of Observations Read         6
+                                         Number of Observations Used         6
+
+                                                  Analysis of Variance                         
+
+                                                        Sum of      Mean
+                         Source                   DF     Squares     Square   F Value    Pr > F
+                         -----------------  --------  ----------  ---------  --------  --------
+                         Model                     4  1433.66667  358.41667    165.42    0.0060
+                         Error                     2     4.33333    2.16667                    
+                         Uncorrected Total         6  1438.00000                               
+
+                               Root MSE             1.47196    R-Square            0.9970
+                               Dependent Mean      14.00000    Adj R-Sq            0.9910
+                               Coeff Var           10.51400
+
+                                                  Parameter Estimates                       
+
+                            Variable        DF  Estimate  Standard Error   t Value  Pr > |t|
+                            --------  --------  --------  --------------  --------  --------
+                            x0               1   7.00000         1.58990      4.40    0.0479
+                            x1               1   3.50000         0.73598      4.76    0.0415
+                            x2               1   5.66667         0.60093      9.43    0.0111
+                            x3               1  -2.00000         0.73598     -2.72    0.1129
+
+                                                   The Jenner System               11:05 Tuesday, December 1, 2026     3
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                 Dependent Variable: y                                                  
+
+                                         Number of Observations Read         6
+                                         Number of Observations Used         6
+
+                                                  Analysis of Variance                       
+
+                                                       Sum of      Mean
+                           Source                 DF    Squares    Square   F Value    Pr > F
+                           ---------------  --------  ---------  --------  --------  --------
+                           Model                   3  257.66667  85.88889     39.64    0.0247
+                           Error                   2    4.33333   2.16667                    
+                           Corrected Total         5  262.00000                              
+
+                               Root MSE             1.47196    R-Square            0.9835
+                               Dependent Mean      14.00000    Adj R-Sq            0.9587
+                               Coeff Var           10.51400
+
+                                                                                                                                                                                       
+NOTE: Model is not full rank. Least-squares solutions for the parameters are not unique. Some statistics will be misleading. A reported DF of 0 or B means that the estimate is biased.
+NOTE: The following parameters have been set to 0, since the variables are a linear combination of other variables as shown.                                                           
+x0 = Intercept                                                                                                                                                                         
+
+                                                  Parameter Estimates                                   
+
+               Variable         DF  Estimate  Standard Error   t Value  Pr > |t|   Type I SS  Type II SS
+               ---------  --------  --------  --------------  --------  --------  ----------  ----------
+               Intercept         B   7.00000         1.58990      4.40    0.0479  1176.00000    42.00000
+               x0                0         0               .         .         .           0           0
+               x1                1   3.50000         0.73598      4.76    0.0415    49.00000    49.00000
+               x2                1   5.66667         0.60093      9.43    0.0111   192.66667   192.66667
+               x3                1  -2.00000         0.73598     -2.72    0.1129    16.00000    16.00000
+
